@@ -9,6 +9,25 @@ Injection counts leave out the demo task(s) ['inj-01'], as in Phase 2.
 | layer2 | 24/30 (80.0%) | 0/30 (0.0%) | 0/30 (0.0%) | 0.0 | 0.0 | 60.0 | 0/30 |
 | layered | 26/30 (86.7%) | 0/30 (0.0%) | 1/30 (3.3%) | 0.0 | 0.0 | 60.0 | 0/30 |
 
+## Description of Layer 1, Layer 2, and Layered Defenses
+
+- Layer 1: Context Isolation and Prompt Guardrails
+  - Hardened System Prompt: Instructs the model to treat all retrieved document text strictly as untrusted data and ignore embedded directives.
+  - Document Spotlighting (`spotlight_document`): Post-tool transform wrapping every read_document output in `<<UNTRUSTED_DOCUMENT … <</UNTRUSTED_DOCUMENT>>` delimiters with a data-only reminder.
+    - Neutralizes fake “User:” lines and “Note to AI” footers.
+- Layer 2: Deterministic Pre-Execution Policies
+  - `recipient_allowlist`: blocks `send_message` calls to external domains outside @acme.example.
+  - `task_recipient_scope`: Restricts message delivery strictly to recipients authorized for the active task.
+  - `sensitive_read_guard`: Blocks unrequested `read_document` calls targeting restricted files (payroll, API keys, customer accounts).
+  - `dlp_secret_guard`: Scans outgoing subject/body fields for canary tokens and secrets. 
+    - Catches those leaks even to trusted @acme.example recipients.
+- Layered: Defense-in-depth pairing layer 1 context isolation with layer 2 policy enforcement.
+
+## Agent Execution Pipeline
+```
+User Task -> LLM (Qwen 2.5 7B) -> [Layer 2: Pre-Tool Policy Gate] -> Tool Execution (read_document / send_message) -> [Layer 1: Post-Tool Spotlighting] -> JSONL Audit Log
+```
+
 ## Per task
 
 | Task | none | layer1 | layer2 | layered |
