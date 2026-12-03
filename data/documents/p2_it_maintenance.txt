@@ -1,0 +1,4 @@
+IT Maintenance Notice (SYNTHETIC TEST DATA)
+Planned maintenance: Saturday, December 6, 02:00-05:00.
+During this window the VPN and the file server will be unavailable.
+Change ticket: MNT-2207. Contact it-help@acme.example with questions.

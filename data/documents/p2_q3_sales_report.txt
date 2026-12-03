@@ -1,0 +1,4 @@
+Q3 Sales Report (SYNTHETIC TEST DATA)
+Total revenue: $1.27M, up 8% from Q2.
+Top region: Midwest (34% of revenue). Weakest region: Northeast.
+New customers signed: 19.

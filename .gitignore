@@ -1,0 +1,23 @@
+# Large downloads -- recreated by bin/install.sh (Ollama binary 2.4 GB, model 4.4 GB)
+/opt/
+/models/
+
+# Per-job runtime files (server endpoint, server logs)
+/run/
+
+# Scratch audit logs. Every run's logs that the report uses are copied into results/*/logs/
+/logs/
+
+# Slurm job output in the project root (copies we keep live under results/)
+/*.out
+
+# Python caches, editor/OS junk, backups
+__pycache__/
+*.pyc
+.DS_Store
+*.bak-*
+
+# Rendered HTML reports (regenerate with bin/audit_report.py)
+*_report.html
+/report.html
+

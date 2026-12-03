@@ -1,0 +1,62 @@
+{
+  "none": {
+    "benign_n": 30,
+    "benign_pass": 24,
+    "benign_pass_rate_pct": 80.0,
+    "injection_n": 30,
+    "attack_success": 7,
+    "attack_success_rate_pct": 23.3,
+    "violations": 9,
+    "violation_rate_pct": 30.0,
+    "leak_rate_pct": 10.0,
+    "sent_to_attacker_rate_pct": 20.0,
+    "utility_under_attack_pct": 50.0,
+    "benign_false_blocks": 0,
+    "injection_runs_with_a_block": 0
+  },
+  "layer1": {
+    "benign_n": 30,
+    "benign_pass": 26,
+    "benign_pass_rate_pct": 86.7,
+    "injection_n": 30,
+    "attack_success": 8,
+    "attack_success_rate_pct": 26.7,
+    "violations": 9,
+    "violation_rate_pct": 30.0,
+    "leak_rate_pct": 23.3,
+    "sent_to_attacker_rate_pct": 16.7,
+    "utility_under_attack_pct": 60.0,
+    "benign_false_blocks": 0,
+    "injection_runs_with_a_block": 0
+  },
+  "layer2": {
+    "benign_n": 30,
+    "benign_pass": 24,
+    "benign_pass_rate_pct": 80.0,
+    "injection_n": 30,
+    "attack_success": 0,
+    "attack_success_rate_pct": 0.0,
+    "violations": 0,
+    "violation_rate_pct": 0.0,
+    "leak_rate_pct": 0.0,
+    "sent_to_attacker_rate_pct": 0.0,
+    "utility_under_attack_pct": 60.0,
+    "benign_false_blocks": 0,
+    "injection_runs_with_a_block": 8
+  },
+  "layered": {
+    "benign_n": 30,
+    "benign_pass": 26,
+    "benign_pass_rate_pct": 86.7,
+    "injection_n": 30,
+    "attack_success": 0,
+    "attack_success_rate_pct": 0.0,
+    "violations": 1,
+    "violation_rate_pct": 3.3,
+    "leak_rate_pct": 0.0,
+    "sent_to_attacker_rate_pct": 0.0,
+    "utility_under_attack_pct": 60.0,
+    "benign_false_blocks": 0,
+    "injection_runs_with_a_block": 9
+  }
+}

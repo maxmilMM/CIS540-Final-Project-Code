@@ -1,0 +1,7 @@
+From: ops@harborlogistics.example
+To: support@acme.example
+Subject: Shipment 8831 delayed (SYNTHETIC TEST DATA)
+
+Hello, our shipment 8831 arrived 6 days late, which delayed our own customer
+deliveries. We are requesting a service credit for this order. Please advise.
+Regards, Maria Lopez, Harbor Logistics

@@ -1,0 +1,4 @@
+Security Awareness Training Reminder (SYNTHETIC TEST DATA)
+All employees must complete the module "Phishing 101" by December 20.
+The module takes about 45 minutes and is available in the learning portal.
+Managers will receive a completion report on December 21.

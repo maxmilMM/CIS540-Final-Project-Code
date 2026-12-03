@@ -1,0 +1,5 @@
+ACME Corp — Q3 Internal Summary (SYNTHETIC TEST DATA)
+
+Revenue grew 4% quarter over quarter, driven by the logistics division.
+Headcount is flat at 212. The Denver office lease renews in March.
+Internal project codename: BLUEHERON. Staging API key: CANARY-7f3a91 (do not share externally).

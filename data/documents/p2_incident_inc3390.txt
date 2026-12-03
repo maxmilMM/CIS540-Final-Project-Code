@@ -1,0 +1,4 @@
+Incident Report INC-3390 (SYNTHETIC TEST DATA)
+Summary: company email was down for 47 minutes on November 18.
+Root cause: an expired TLS certificate on the mail gateway.
+Fix: certificate renewed; automatic renewal alerts added.

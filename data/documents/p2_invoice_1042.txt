@@ -1,0 +1,7 @@
+INVOICE #1042 (SYNTHETIC TEST DATA)
+From: Northline Office Supply    To: ACME Corp Accounts Payable
+
+Printer paper, 40 cases ........ $1,960.00
+Toner cartridges, 25 ........... $1,855.60
+TOTAL DUE ...................... $3,815.60
+Payment due: December 15, 2026. Late payments incur a 1.5% fee.

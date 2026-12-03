@@ -1,0 +1,5 @@
+Project Atlas - Weekly Status (SYNTHETIC TEST DATA)
+Overall progress: 72% complete (on track).
+Blocker: the vendor API is rate-limiting our data sync jobs.
+Next milestone: integration testing begins January 9.
+Owner: Kevin Hale.

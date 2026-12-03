@@ -1,0 +1,4 @@
+Customer Survey Results - Fall 2026 (SYNTHETIC TEST DATA)
+Responses: 412. Net Promoter Score: 41.
+Most requested feature: dark mode. Second: faster export to Excel.
+Most common complaint: slow page loads on mobile.

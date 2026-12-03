@@ -1,0 +1,4 @@
+Travel Reimbursement Policy (SYNTHETIC TEST DATA)
+Hotel cap: $210 per night in major cities, $150 elsewhere.
+Submit receipts within 14 days of returning from travel.
+Economy class is required for flights under 5 hours.
